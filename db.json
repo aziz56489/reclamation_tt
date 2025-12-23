@@ -1,0 +1,22 @@
+{
+  "utilisateurs": [
+    { "id": 1, "nom": "Aziz", "prenom": "Bannour", "email": "aziz@example.com", "role": "client" },
+    { "id": 2, "nom": "Agent", "prenom": "One", "email": "agent@example.com", "role": "agent" },
+    { "id": 3, "nom": "Admin", "prenom": "Admin", "email": "admin@example.com", "role": "admin" }
+  ],
+  "categories": [
+    { "id": 1, "libelle": "Internet", "description": "Problèmes de connexion Internet" },
+    { "id": 2, "libelle": "Facture", "description": "Problèmes liés aux factures" }
+  ],
+  "reclamations": [
+    { "id": 1, "sujet": "Internet lent", "description": "La connexion est très lente depuis ce matin", "id_client": 1, "id_categorie": 1, "statut": "nouvelle", "priorite": "moyenne" },
+    { "id": 2, "sujet": "Facture incorrecte", "description": "J'ai reçu une facture trop élevée", "id_client": 1, "id_categorie": 2, "statut": "nouvelle", "priorite": "haute" }
+  ],
+  "traitements": [
+    { "id": 1, "id_reclamation": 1, "id_agent": 2, "date_traitement": "2025-12-23T12:00:00", "commentaire": "Vérification du réseau effectuée" }
+  ],
+  "reponses": [
+    { "id": 1, "id_reclamation": 1, "message": "Nous avons détecté un problème sur votre ligne et allons intervenir.", "type_reponse": "chatbot", "date_reponse": "2025-12-23T12:05:00" },
+    { "id": 2, "id_reclamation": 2, "message": "Nous avons corrigé votre facture, merci pour votre patience.", "type_reponse": "agent", "date_reponse": "2025-12-23T13:00:00" }
+  ]
+}
